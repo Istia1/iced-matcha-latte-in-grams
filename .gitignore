@@ -1,0 +1,14 @@
+# Secrets — never commit keypairs or credentials
+*keypair*.json
+wallet.json
+.env
+.env.*
+!.env.example
+
+# make.fun transcript bundles
+transcripts*.tar.gz
+transcripts/
+
+# Python
+__pycache__/
+*.pyc
